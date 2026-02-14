@@ -1,0 +1,5 @@
+{
+  "name": "DDPaiFlow Landing Page",
+  "description": "A modern, mobile-first landing page for DDPaiFlow designed to collect leads from TikTok with automated CSV export functionality for Google AI Studio integration.",
+  "requestFramePermissions": []
+}
